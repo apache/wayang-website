@@ -251,8 +251,8 @@ title: 'Apache Wayang™',
         },
       ],
       logo: {
-        width: 160,
-        src: "/img/asf-logo.svg",
+        width: 192,
+        src: "/img/asf-logo-white.svg",
         href: "https://www.apache.org/",
         alt: "The ASF — Apache Software Foundation"
       },

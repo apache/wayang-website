@@ -152,10 +152,6 @@
 
 .footer__logo {
   margin-top: 24px;
-  /* Official primary-color ASF artwork on white. Padding preserves the clear
-     space required by the ASF style guide (at least the uppercase A's height).
-     Source: https://www.apache.org/foundation/press/kit/asf_logo_wide.svg */
-  background: #fff;
   padding: 24px;
   max-width: 100%;
   height: auto;
